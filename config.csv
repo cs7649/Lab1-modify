@@ -1,0 +1,6 @@
+daily_url_common:https://eodhistoricaldata.com/api/eod/
+intraday_url_common:https://eodhistoricaldata.com/api/intraday/
+start_date:2025-10-19
+end_date:2025-10-26
+api_token: 67474cf3ba4e10.64365179
+symbol:MSFT,IBM,GOOGL
